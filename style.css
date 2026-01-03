@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f7f6;
+    font-family: 'Poppins', sans-serif;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 950px;
+    margin: 30px auto;
+    background-color: #E4F9F5;
+    /* আপনার পছন্দের কালার */
+    padding: 50px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.profile-image {
+    height: 130px;
+    width: 130px;
+    border: 5px solid #111;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 25px;
+}
+
+.header-bio h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #111;
+}
+
+.subtitle {
+    font-size: 20px;
+    color: #006a4e;
+    font-weight: 600;
+}
+
+.header-contact p {
+    font-size: 14px;
+    margin-bottom: 5px;
+    text-align: right;
+}
+
+.header-contact a {
+    text-decoration: none;
+    color: #0044cc;
+}
+
+/* Lines */
+.bold-hr {
+    border: 2px solid #111;
+    margin: 25px 0;
+}
+
+.thin-hr {
+    border: 0.5px solid #ccc;
+    margin: 20px 0;
+}
+
+/* Section Layout */
+.section {
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.section-title {
+    flex: 30%;
+}
+
+.section-title h2 {
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #111;
+}
+
+.section-content {
+    flex: 70%;
+}
+
+/* Projects & Skills */
+.project-box {
+    background: rgba(255, 255, 255, 0.5);
+    padding: 15px;
+    border-radius: 5px;
+    border-left: 5px solid #000;
+}
+
+.skills-grid p {
+    margin-bottom: 8px;
+}
+
+.education-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.edu-item h3 {
+    font-size: 18px;
+    color: #111;
+}
+
+/* Footer */
+.footer {
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+    padding: 40px;
+    margin-top: 40px;
+    border-radius: 0 0 8px 8px;
+}
+
+.social-links a {
+    color: #40e0d0;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.footer p {
+    margin-top: 15px;
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .section {
+        flex-direction: column;
+    }
+
+    .header-left {
+        flex-direction: column;
+        text-align: center;
+        margin: auto;
+    }
+
+    .profile-image {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    .header-contact {
+        text-align: center;
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .header-contact p {
+        text-align: center;
+    }
+
+    .education-grid {
+        flex-direction: column;
+    }
+}
